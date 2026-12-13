@@ -1,0 +1,33 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+# External dataset and generated results
+/dataset/
+/.runs/
+/output.csv
+/code/evaluation/traces/
+/code/evaluation/evaluation.md
+/code/evaluation/usage_report.md
+# Private competition artifacts
+*.zip
+*.tar.gz
+*.jsonl
+*.sqlite
+*.sqlite-*
+log.txt
+agent-trace/
+transcript_backup/
+chatgpt-planning*
+INTERVIEW_PREP.md
+# Editor and OS files
+.vscode/
+.zed/
+.idea/
+.DS_Store
